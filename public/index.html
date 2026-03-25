@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Career AI Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🚀 Career AI Assistant</h1>
+
+<!-- AUTH -->
+<div id="auth">
+  <h2>Register</h2>
+  <input id="reg-username" placeholder="Username">
+  <input id="reg-email" placeholder="Email">
+  <input id="reg-password" type="password" placeholder="Password">
+
+  <select id="career">
+    <option>Software Engineer</option>
+    <option>AI ML Engineer</option>
+  </select>
+
+  <button onclick="register()">Register</button>
+
+  <h2>Login</h2>
+  <input id="login-email" placeholder="Email">
+  <input id="login-password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- TEST -->
+<div id="test" class="hidden">
+  <h2>Behavioral Test</h2>
+  <div id="questions"></div>
+  <button onclick="submitTest()">Start Chat</button>
+</div>
+
+<!-- CHAT -->
+<div id="chat" class="hidden">
+  <h2>Chat</h2>
+  <div id="messages"></div>
+
+  <input id="messageInput" placeholder="Type message...">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
